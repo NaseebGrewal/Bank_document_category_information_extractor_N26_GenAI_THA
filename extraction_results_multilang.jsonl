@@ -1,0 +1,1 @@
+{"file_path": "./documents/doc-01.pdf", "original_filename": "doc-01.pdf", "extraction_status": "failed (critical error)", "detected_language": null, "raw_text_preview": null, "standardized_data": {"dates": [], "names": [], "addresses": [], "monetary_amounts": []}, "other_entities": [], "errors": ["Text extraction failed due to critical error (Tesseract/Poppler?)."]}
